@@ -1,0 +1,15 @@
+{
+  "abi": "arm64-v8a",
+  "bundle_sha256sum": "1ebc52bd2640a787c07422da350ece4124082145073780418b542857c5fd2b17",
+  "engine_version": "tectonic-0.16.9",
+  "format_serial": 33,
+  "min_app_version_code": 13,
+  "module_id": "tectonic",
+  "module_version": "1.0.0",
+  "notes": "Tectonic PDF engine (offline LaTeX+Xelatex bundle, ~26MB)",
+  "release_tag": "module-tectonic-v1.0.0",
+  "schema_version": 1,
+  "zip_file": "lab2phys-tectonic-module-v1.0.0-arm64.zip",
+  "zip_sha256": "f215d881effb6ee3ccac9c9e311c7ada53539af83eb4945e2ec36bb61d5d73d0",
+  "zip_size": 26060043
+}

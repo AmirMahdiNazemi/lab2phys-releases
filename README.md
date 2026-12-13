@@ -27,6 +27,16 @@ This repository carries **releases only**: the APK plus the Ed25519-signed `upda
 - **Honest updates.** The in-app updater verifies the Ed25519-signed manifest, then the exact size and SHA-256 of the download, before anything is installed. The system installer always asks first — nothing updates behind your back.
 - **Offline first.** One APK, on-device Python, no account, no server, no uploads.
 
+<table>
+<tr>
+<td width="33%" valign="top"><img src="assets/card-01.svg" alt="Circuit experiments" width="100%"></td>
+<td width="33%" valign="top"><img src="assets/card-02.svg" alt="Offline tools" width="100%"></td>
+<td width="33%" valign="top"><img src="assets/card-03.svg" alt="Real Tectonic module" width="100%"></td>
+</tr>
+</table>
+
+<img src="assets/stack.svg" alt="Stack" width="100%">
+
 <img src="assets/sec-03-get-it.svg" alt="03 GET IT" width="100%">
 
 **Android 8.0+**

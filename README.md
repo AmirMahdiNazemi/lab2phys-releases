@@ -35,6 +35,14 @@ This repository carries **releases only**: the APK plus the Ed25519-signed `upda
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="33%" valign="top"><img src="assets/shot-01-home.svg" alt="LAB2PHYS home screen on Android" width="100%"></td>
+<td width="33%" valign="top"><img src="assets/shot-02-code.svg" alt="LAB2PHYS editable experiment code screen" width="100%"></td>
+<td width="33%" valign="top"><img src="assets/shot-03-tools.svg" alt="LAB2PHYS tools screen with code-to-PDF" width="100%"></td>
+</tr>
+</table>
+
 <img src="assets/stack.svg" alt="Stack" width="100%">
 
 <img src="assets/sec-03-get-it.svg" alt="03 GET IT" width="100%">

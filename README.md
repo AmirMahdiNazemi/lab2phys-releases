@@ -1,6 +1,6 @@
 ﻿<p align="center"><img src="assets/header.svg" alt="LAB2PHYS" width="100%"></p>
 
-<p align="center"><img src="assets/chip-status.svg" alt="STATUS ACTIVE" height="30"> <img src="assets/chip-platform.svg" alt="PLATFORM ANDROID" height="30"> <img src="assets/chip-release.svg" alt="RELEASE v1.0.0" height="30"></p>
+<p align="center"><img src="assets/chip-status.svg" alt="STATUS ACTIVE" height="30"> <img src="assets/chip-platform.svg" alt="PLATFORM ANDROID" height="30"> <img src="assets/chip-release.svg" alt="RELEASE v1.0.1" height="30"></p>
 
 <img src="assets/sec-01-manifest.svg" alt="01 MANIFEST" width="100%">
 
@@ -9,7 +9,7 @@ NAME     ::  LAB2PHYS
 MAKER    ::  Aion Technologies
 PACKAGE  ::  ir.lab2phys.webpoc
 PLATFORM ::  Android 8.0+ (arm64-v8a)
-RELEASE  ::  v1.0.0 (vc17, production-signed)
+RELEASE  ::  v1.0.1 (vc18, production-signed)
 CHANNEL  ::  Signed releases via the in-app updater
 ```
 
@@ -41,7 +41,7 @@ This repository carries **releases only**: the APK plus the Ed25519-signed `upda
 
 **Android 8.0+**
 
-1. Download the APK from [the latest release](releases/latest) (or [v1.0.0](releases/tag/v1.0.0)). The other two assets (`update-manifest.json` + `.sig`) are for the in-app updater — a normal install only needs the APK.
+1. Download the APK from [the latest release](releases/latest) (or [v1.0.1](releases/tag/v1.0.1)). The other two assets (`update-manifest.json` + `.sig`) are for the in-app updater — a normal install only needs the APK.
 2. Open it on Android 8.0 or newer and follow the standard installer. If Android asks, allow "install unknown apps" for your browser first.
 3. Optional: verify the download against the `apk_sha256` recorded in `update-manifest.json`.
 

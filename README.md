@@ -1,6 +1,6 @@
 ﻿<p align="center"><img src="assets/header.svg" alt="LAB2PHYS" width="100%"></p>
 
-<p align="center"><img src="assets/chip-status.svg" alt="STATUS ACTIVE" height="30"> <img src="assets/chip-platform.svg" alt="PLATFORM ANDROID" height="30"> <img src="assets/chip-release.svg" alt="RELEASE v0.4.13-TEST4" height="30"></p>
+<p align="center"><img src="assets/chip-status.svg" alt="STATUS ACTIVE" height="30"> <img src="assets/chip-platform.svg" alt="PLATFORM ANDROID" height="30"> <img src="assets/chip-release.svg" alt="RELEASE v1.0.0" height="30"></p>
 
 <img src="assets/sec-01-manifest.svg" alt="01 MANIFEST" width="100%">
 
@@ -9,7 +9,7 @@ NAME     ::  LAB2PHYS
 MAKER    ::  Aion Technologies
 PACKAGE  ::  ir.lab2phys.webpoc
 PLATFORM ::  Android 8.0+ (arm64-v8a)
-RELEASE  ::  v0.4.13-phase2.6-test4 (vc16)
+RELEASE  ::  v1.0.0 (vc17, production-signed)
 CHANNEL  ::  Signed releases via the in-app updater
 ```
 
@@ -17,7 +17,7 @@ LAB2PHYS is an **offline physics laboratory** for Android: circuit experiments w
 
 This repository carries **releases only**: the APK plus the Ed25519-signed `update-manifest.json` (+ `.sig`) that the in-app updater consumes, and the optional downloadable Tectonic module. No application source code lives here — the source is maintained in a separate private repository. A mirror of this repository is kept at [AmirMahdiNazemi/lab2phys-releases](https://github.com/AmirMahdiNazemi/lab2phys-releases), and the app falls back to it automatically.
 
-**Test channel.** Builds published here are updater-test builds signed with a test certificate — treat them as testing artifacts, not a production release.
+**Stable channel.** Releases published here are production-signed stable builds for everyday use; the in-app updater installs them only after signature, size and SHA-256 verification. One-time note: installations signed with the earlier debug test certificate cannot update in place — uninstall once and fresh-install; your PDFs in Download are preserved.
 
 <img src="assets/sec-02-arsenal.svg" alt="02 ARSENAL" width="100%">
 
@@ -41,7 +41,7 @@ This repository carries **releases only**: the APK plus the Ed25519-signed `upda
 
 **Android 8.0+**
 
-1. Download the APK from [the latest release](releases/latest) (or [v0.4.13-phase2.6-test4](releases/tag/v0.4.13-phase2.6-test4)). The other two assets (`update-manifest.json` + `.sig`) are for the in-app updater — a normal install only needs the APK.
+1. Download the APK from [the latest release](releases/latest) (or [v1.0.0](releases/tag/v1.0.0)). The other two assets (`update-manifest.json` + `.sig`) are for the in-app updater — a normal install only needs the APK.
 2. Open it on Android 8.0 or newer and follow the standard installer. If Android asks, allow "install unknown apps" for your browser first.
 3. Optional: verify the download against the `apk_sha256` recorded in `update-manifest.json`.
 

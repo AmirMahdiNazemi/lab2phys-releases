@@ -65,6 +65,13 @@ This repository carries **releases only**: the APK plus the Ed25519-signed `upda
 2. Open it on Android 8.0 or newer and follow the standard installer. If Android asks, allow "install unknown apps" for your browser first.
 3. Optional: verify the download against the `apk_sha256` recorded in `update-manifest.json`.
 
+
+**Windows 10/11 (desktop, x64)**
+
+1. Download `LAB2PHYS-Setup-x64.exe` from the [desktop v1.1.1 release](releases/tag/desktop-v1.1.1) (currently published in the personal mirror; the primary channel follows). SHA-256: `101DDE6478E902C8AAB7A84AD22121470C92E2B866B8E7C5DEA3E34D93DEC9DB`
+2. Run the installer â€” per-user, no administrator rights needed, and you can choose the install folder. Your data always stays in `%LOCALAPPDATA%\LAB2PHYS\data`, even if you install elsewhere.
+3. The desktop build is **unsigned**: Windows SmartScreen may warn ("Windows protected your PC") â€” choose **More info â†’ Run anyway** after verifying the SHA-256 above.
+4. Desktop updates are checked against the `desktop-updates` branch of this repository (Ed25519-signed manifest; the app verifies the signature before installing). Tectonic is bundled inside the desktop app, so TeX compiles work fully offline.
 Already installed? LAB2PHYS checks these Releases for newer signed builds — from the Home tab, the **Update** card → **Check for updates**. Downloads are size- and SHA-256-verified on-device before install.
 
 **Tectonic module (optional, 26 MB)**

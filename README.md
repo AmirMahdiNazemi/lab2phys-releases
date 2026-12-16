@@ -43,6 +43,16 @@ This repository carries **releases only**: the APK plus the Ed25519-signed `upda
 </tr>
 </table>
 
+<p align="center"><strong>WINDOWS DESKTOP</strong></p>
+
+<table>
+<tr>
+<td width="33%" valign="top"><img src="assets/desktop-01-home.webp" alt="LAB2PHYS Windows desktop home screen" width="100%"></td>
+<td width="33%" valign="top"><img src="assets/desktop-02-board.png" alt="LAB2PHYS breadboard guide on Windows desktop" width="100%"></td>
+<td width="33%" valign="top"><img src="assets/desktop-03-compiler.png" alt="LAB2PHYS compiler (Studio) on Windows desktop" width="100%"></td>
+</tr>
+</table>
+
 <img src="assets/stack.svg" alt="Stack" width="100%">
 
 <img src="assets/sec-03-get-it.svg" alt="03 GET IT" width="100%">

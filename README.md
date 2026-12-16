@@ -1,5 +1,7 @@
 ﻿<p align="center"><img src="assets/header.svg" alt="LAB2PHYS" width="100%"></p>
 
+<p align="right"><a href="README.md">English</a> | <a href="README.fa.md">ظپط§ط±ط³غŒ</a></p>
+
 <p align="center"><img src="assets/chip-status.svg" alt="STATUS ACTIVE" height="30"> <img src="assets/chip-platform.svg" alt="PLATFORM ANDROID" height="30"> <img src="assets/chip-release.svg" alt="RELEASE v1.0.1" height="30"></p>
 
 <img src="assets/sec-01-manifest.svg" alt="01 MANIFEST" width="100%">
@@ -8,12 +10,12 @@
 NAME     ::  LAB2PHYS
 MAKER    ::  Aion Technologies
 PACKAGE  ::  ir.lab2phys.webpoc
-PLATFORM ::  Android 8.0+ (arm64-v8a)
-RELEASE  ::  v1.0.1 (vc18, production-signed)
+PLATFORM ::  Android 8.0+ (arm64-v8a) آ· Windows 10/11 x64 (desktop)
+RELEASE  ::  Android v1.1.0 آ· Desktop v1.1.1 (production-signed)
 CHANNEL  ::  Signed releases via the in-app updater
 ```
 
-LAB2PHYS is an **offline physics laboratory** for Android: circuit experiments with real calculations, code-to-PDF, a circuit generator, and real LaTeX compilation — all on the phone, no server involved.
+LAB2PHYS is an **offline physics laboratory** for Android and Windows desktop: circuit experiments with real calculations, code-to-PDF, a circuit generator, and real LaTeX compilation — all on the phone, no server involved.
 
 This repository carries **releases only**: the APK plus the Ed25519-signed `update-manifest.json` (+ `.sig`) that the in-app updater consumes, and the optional downloadable Tectonic module. No application source code lives here — the source is maintained in a separate private repository. A mirror of this repository is kept at [AmirMahdiNazemi/lab2phys-releases](https://github.com/AmirMahdiNazemi/lab2phys-releases), and the app falls back to it automatically.
 
@@ -47,9 +49,9 @@ This repository carries **releases only**: the APK plus the Ed25519-signed `upda
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="assets/desktop-01-home.webp" alt="LAB2PHYS Windows desktop home screen" width="100%"></td>
-<td width="33%" valign="top"><img src="assets/desktop-02-board.png" alt="LAB2PHYS breadboard guide on Windows desktop" width="100%"></td>
-<td width="33%" valign="top"><img src="assets/desktop-03-compiler.png" alt="LAB2PHYS compiler (Studio) on Windows desktop" width="100%"></td>
+<td width="33%" valign="top"><img src="assets/desktop-01-home.svg" alt="LAB2PHYS Windows desktop home screen" width="100%"></td>
+<td width="33%" valign="top"><img src="assets/desktop-02-board.svg" alt="LAB2PHYS breadboard guide on Windows desktop" width="100%"></td>
+<td width="33%" valign="top"><img src="assets/desktop-03-compiler.svg" alt="LAB2PHYS compiler (Studio) on Windows desktop" width="100%"></td>
 </tr>
 </table>
 

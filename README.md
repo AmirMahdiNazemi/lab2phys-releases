@@ -1,6 +1,6 @@
 ﻿<p align="center"><img src="assets/header.svg" alt="LAB2PHYS" width="100%"></p>
 
-<p align="right"><a href="README.md">English</a> | <a href="README.fa.md">ظپط§ط±ط³غŒ</a></p>
+<p align="right"><span dir="ltr"><a href="README.md"><strong>English</strong></a> | <a href="README.fa.md">فارسی</a></span></p>
 
 <p align="center"><img src="assets/chip-status.svg" alt="STATUS ACTIVE" height="30"> <img src="assets/chip-platform.svg" alt="PLATFORM ANDROID" height="30"> <img src="assets/chip-release.svg" alt="RELEASE v1.0.1" height="30"></p>
 
@@ -89,5 +89,10 @@ Already installed? LAB2PHYS checks these Releases for newer signed builds — fr
 <img src="assets/sec-04-signal.svg" alt="04 SIGNAL" width="100%">
 
 Questions, bugs or ideas about the app: use the app's support channel. For everything else Aion Technologies builds, visit the [organisation page](https://github.com/AION-Industries).
+
+
+**Third-party licenses**
+
+LAB2PHYS bundles open-source components under their own licenses (full texts in `THIRD-PARTY-LICENSES.txt` in this repository): Tectonic (MIT), the Vazirmatn font (SIL Open Font License 1.1), and DejaVu Sans Mono (free license). No affiliation or endorsement implied.
 
 <p align="center"><img src="assets/footer.svg" alt="End of transmission" width="100%"></p>

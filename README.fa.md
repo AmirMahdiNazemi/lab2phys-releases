@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/header.svg" alt="LAB2PHYS" width="100%"></p>
 
-<p align="right"><a href="README.md">English</a> | <a href="README.fa.md">فارسی</a></p>
+<p align="right"><span dir="rtl"><a href="README.fa.md"><strong>فارسی</strong></a> | <a href="README.md">English</a></span></p>
 
 <p align="center"><img src="assets/chip-status.svg" alt="STATUS ACTIVE" height="30"> <img src="assets/chip-platform.svg" alt="PLATFORM ANDROID + WINDOWS" height="30"> <img src="assets/chip-release.svg" alt="RELEASE v1.1.1" height="30"></p>
 
@@ -91,6 +91,11 @@ LAB2PHYS یک **آزمایشگاه فیزیک آفلاین** برای اندرو
 <img src="assets/sec-04-signal.svg" alt="04 SIGNAL" width="100%">
 
 سوال، باگ یا ایده درباره برنامه: از کانال پشتیبانی برنامه استفاده کنید. برای بقیه چیزهایی که Aion Technologies می‌سازد، به [صفحه سازمان](https://github.com/AION-Industries) سر بزنید.
+
+
+**مجوزهای شخص ثالث**
+
+LAB2PHYS برخی اجزای متن‌باز را تحت مجوزهای خودشان همراه دارد (متن کامل در فایل `THIRD-PARTY-LICENSES.txt` همین ریپو): ‏Tectonic با مجوز MIT، فونت وزیرمتن با SIL OFL 1.1 و DejaVu Sans Mono با مجوز آزاد. این به‌معنای تأیید یا وابستگی از طرف سازندگان آن‌ها نیست.
 
 <p align="center"><img src="assets/footer.svg" alt="End of transmission" width="100%"></p>
 

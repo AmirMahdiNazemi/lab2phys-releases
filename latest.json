@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.1",
-    "notes":  "LAB2PHYS desktop 1.1.1",
-    "pub_date":  "2026-12-16T14:14:00Z",
+    "version":  "2.0.0",
+    "notes":  "LAB2PHYS desktop 2.0.0",
+    "pub_date":  "2026-12-20T10:25:30Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURnBnaDg2NCtYeWxremNhWmVKdVVvbGFKRXkwSHltdGJaazFvS2puMWJmTWszTVVuanVmaHVKbXk0VG8xakQwVmRMNUxVdjV3ajFxa2tSb3p4aTN4UlhZQTZtcGVwbUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMwNDM5CWZpbGU6TEFCMlBIWVNfMS4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4xCjFML1U4S1YrY2hOanZWN3kxSHk4TTArQTExY2h4SzRuZW9OdWJMdDFieE8vMHN3N2VCc1VGQVoweEZES0FJYVJJWXdwN1NreTlCS2xaYjJ3YURUNUFRPT0K",
-                                             "url":  "https://github.com/AmirMahdiNazemi/lab2phys-releases/releases/download/desktop-v1.1.1/LAB2PHYS-Setup-x64.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURnBnaDg2NCtYeW9Ra3NybEdZcTlhcnlNdlhOSlBMRlYzS0JBVWlDelpTZlVIQkdWUnI0TndIWWNnKytlc1NaTjc1VHdCQTQ0bGNCUkZmMmhmT1pEbFZ2eXc0Qm1ZRndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYyMzI5CWZpbGU6TEFCMlBIWVNfMi4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4wCm9DR2tjaUI0eWtGYlRvTVlxZ283cFdGT0lONHQrSVJnK3ZvbndoaFlQUklkVE00UW1vbjBuMVRRcUwxRFZHakRPMzNVVmlMWjlBSkJPS3ZoRVNUMkFRPT0K",
+                                             "url":  "https://github.com/AmirMahdiNazemi/lab2phys-releases/releases/download/desktop-v2.0.0/LAB2PHYS-Setup-x64.exe"
                                          }
                   }
 }
